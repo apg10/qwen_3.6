@@ -1,12 +1,28 @@
 # qwen_3.6 — Qwen Local Inference Lab
 
-Qwen 3.6 lab.
+Laboratorio de inferencia local: Qwen 3.6 y Qwen 4.
 
-Configuración, experimentos y resultados de **Qwen3.6-35B-A3B Q4_K_M en OpenCode**, ejecutado en un laptop con RTX 5070 de 8 GB y 32 GB de RAM.
+Configuración, experimentos y resultados de **Qwen3.6-35B-A3B y Qwen4-35B-A3B en OpenCode**, ejecutados en un laptop con RTX 5070 de 8 GB y 32 GB de RAM.
 
 Este repositorio documenta lo que probamos con Ollama/llama.cpp, Strata, MTP y DFlash, junto con una comparación de Bonsai 2 27B ternario. Incluye intentos fallidos, resultados variables y pruebas pendientes. Es un estudio exploratorio de una sola máquina, no un artículo revisado por pares ni un benchmark universal.
 
-## Configuración operativa seleccionada
+## Actualización: Qwen 4 — 11 de diciembre de 2026
+
+La configuración local seleccionada para Qwen 4 conserva 102.400 tokens y el GGUF UD-Q4_K_M: MTP con **un token draft**, caché MoE de **1.024 MiB**, CPU share **0,95** y microbatch **512**.
+
+| Medición | Original | Seleccionada |
+|---|---:|---:|
+| Generación High, dos prompts cortos, cap de 192 tokens | 36,48 tok/s | **52,99 tok/s** |
+| Prefill de un prompt sintético ~17K, thinking off | 241,93 tok/s | **424,13 tok/s** |
+| Tiempo HTTP de esa solicitud ~17K | 75,37 s | **44,95 s** |
+
+Una prueba adicional procesó 92.932 tokens de entrada sin OOM, con 425,35 tok/s de prefill, 20,32 tok/s de generación y 7.208 MiB de pico total de VRAM. Son mediciones exploratorias de una máquina, no una evaluación de calidad ni tiempos de tareas completas o de compactación.
+
+[Informe, método y limitaciones de Qwen 4](papers/03-qwen4-tuning-20261211.md) · [Evidencia numérica](results/qwen4-2026-12-11/).
+
+Las secciones de Qwen 3.6 que siguen son históricas: no describen el servidor principal actual.
+
+## Configuración Qwen 3.6 seleccionada en el estudio histórico
 
 | Parámetro | Valor |
 |---|---|
@@ -42,7 +58,8 @@ En tareas reales, restaurar 16/16 coincidió con recuperar generación de ~15–
 
 ## Documentación
 
-- [Estudio principal: método, resultados y limitaciones](papers/01-estudio.md)
+- [Qwen 4: ajuste de caché MoE, MTP y prefill](papers/03-qwen4-tuning-20261211.md)
+- [Estudio Qwen 3.6: método, resultados y limitaciones](papers/01-estudio.md)
 - [Prefill desde cero, memoria y pruebas pendientes](papers/02-prefill-memoria.md)
 - [Reproducción, perfiles y servicio persistente](REPRODUCIBILITY.md)
 - [Bitácora de intentos, incluidos los fallidos](EXPERIMENTS.md)
@@ -71,4 +88,4 @@ No se incluyen pesos, API keys, conversaciones, bases de datos OpenCode, código
 
 Quedan pendientes comparaciones controladas de hilos y batch, réplicas suficientes y evaluación integral de calidad. No se publican propuestas como si fueran experimentos completados.
 
-Corte documental: **20 de octubre de 2026, Australia/Sydney**. Preparado localmente; no requiere autenticarse en GitHub para consultarlo.
+Corte del estudio histórico Qwen 3.6: **20 de octubre de 2026, Australia/Sydney**. Actualización Qwen 4: **11 de diciembre de 2026, America/Bogota**. Preparado localmente; no requiere autenticarse en GitHub para consultarlo.

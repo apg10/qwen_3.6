@@ -37,3 +37,7 @@
 | MTP SGLang/NEXTN | Ejemplo del usuario conFP8 ytp8 | No ejecutado en el laptop |
 
 Las fechas exactas de cada etapa temprana no están completamente preservadas. Se evita inventar timestamps y se conserva el orden relativo de la conversación. Los resultados tienen prioridad sobre afirmaciones operativas de los archivos históricos.
+
+## Qwen 4 — 2026-12-11
+
+Se añadieron 38 ejecuciones de ajuste (incluidas repeticiones y cargas distintas), comparaciones bajo perfil performance y una prueba sintética de 92.932 tokens. MTP1 + caché 1.024 MiB / CPU share 0,95 + microbatch 512 fue la combinación seleccionada. La mejora de generación High se midió con cap de 192 tokens; no demuestra mejor calidad ni tareas completas más rápidas. [Informe y evidencia](papers/03-qwen4-tuning-20261211.md).

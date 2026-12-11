@@ -1,0 +1,36 @@
+{
+  "selected": {
+    "name": "high-finalist",
+    "cache": 1024,
+    "share": 0.95,
+    "mtp": 1,
+    "ubatch": 512
+  },
+  "comparison_high": {
+    "original_decode_tps": 36.47815566444961,
+    "selected_decode_tps": 52.98938804708438,
+    "speedup_percent": 45.263342079342216
+  },
+  "comparison_17k": {
+    "original_prefill_tps": 241.92512055930467,
+    "selected_prefill_tps": 424.128756259013,
+    "original_total_seconds": 75.37336625200078,
+    "selected_total_seconds": 44.94662043399967,
+    "selected_decode_tps": 42.36882325448171
+  },
+  "stress": {
+    "input_tokens": 92932,
+    "decode_tps": 20.32468256974277,
+    "prefill_tps": 425.35187637837726,
+    "peak_total_vram_mib": 7208.0,
+    "min_mem_available_gib": 25.15753936767578
+  },
+  "scope": [
+    "Same local GGUF, same runtime, 102400 context, KV q4_0, CPU MoE layers 38, 16 threads, no OpenCode or project changes.",
+    "High comparison used 2 short backend prompts, temperature 1, 192 generated tokens per prompt, seed 42. Long tests used deterministic synthetic records, thinking off.",
+    "This is the best balanced configuration among tested settings on this laptop, not a universal optimum or quality benchmark.",
+    "Power profile performance left enabled by user request.",
+    "Original launch script preserved for rollback."
+  ],
+  "measured_profile_runs": 38
+}

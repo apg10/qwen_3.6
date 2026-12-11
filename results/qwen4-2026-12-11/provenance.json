@@ -1,0 +1,233 @@
+{
+  "transformation": "Removed command lines, local paths, wall-clock timestamps and all generated responses/reasoning. Preserved timings, usage, sampling run labels and sampled telemetry. Source hashes identify local originals; originals are not uploaded.",
+  "sources": [
+    {
+      "source_basename": "baseline-confirm.json",
+      "source_sha256": "0c2eb13a6cf9eedc693d1b72ac3c199e49c0f2c642d0f63ee537ce76b23e14a9",
+      "export": "measurements.json",
+      "config_name": "baseline-confirm"
+    },
+    {
+      "source_basename": "baseline-mtp3.json",
+      "source_sha256": "2e3a0fc0489ed5de7f1b1880e4b112dd29c138ff6744a441e6d60befdb74fa80",
+      "export": "measurements.json",
+      "config_name": "baseline-mtp3"
+    },
+    {
+      "source_basename": "cache1024-s0.json",
+      "source_sha256": "97105d737dc85c6cf44a9ad9532bed49f4a5cb9794cb7a2c199a66210ebab310",
+      "export": "measurements.json",
+      "config_name": "cache1024-s0"
+    },
+    {
+      "source_basename": "cache1024-s075.json",
+      "source_sha256": "430daa8ee7733ddc298649860f760d28966a60ef71280e2e01d57661cc59b8cf",
+      "export": "measurements.json",
+      "config_name": "cache1024-s075"
+    },
+    {
+      "source_basename": "cache256-s0.json",
+      "source_sha256": "537a7d1fae15fb1bd3d81a6902a9052ba35dab63ed5edafadd065da3aa580409",
+      "export": "measurements.json",
+      "config_name": "cache256-s0"
+    },
+    {
+      "source_basename": "cache512-s0.json",
+      "source_sha256": "c7808686aac604f5bbab0b2e7a35954aaba5db378f0aee5d9dddf2ce232c0c41",
+      "export": "measurements.json",
+      "config_name": "cache512-s0"
+    },
+    {
+      "source_basename": "cache512-s075.json",
+      "source_sha256": "f34c48815989d7cb96c2e7e7edf9a794517dbf25208b217b2ddbb22302c28b8a",
+      "export": "measurements.json",
+      "config_name": "cache512-s075"
+    },
+    {
+      "source_basename": "high-baseline.json",
+      "source_sha256": "554bdc54f0accdbf37894afc164ef98493876d7404f69559ad1b5d5fab5d710d",
+      "export": "measurements.json",
+      "config_name": "high-baseline"
+    },
+    {
+      "source_basename": "high-finalist.json",
+      "source_sha256": "7ab1a6158fc4fda170989fbac384404cca0982146d0a53b882c230f9a246993f",
+      "export": "measurements.json",
+      "config_name": "high-finalist"
+    },
+    {
+      "source_basename": "long-baseline-mtp3.json",
+      "source_sha256": "c703d10f8380ce590edef80315eec77f36e909ca2f9711963d06278f362b6a21",
+      "export": "measurements.json",
+      "config_name": "long-baseline-mtp3"
+    },
+    {
+      "source_basename": "long-mtp1-cache1024-s095.json",
+      "source_sha256": "15270f29361290f7c14dd325e79b32f05c109a9760d3c284cfe35cde9edaf89c",
+      "export": "measurements.json",
+      "config_name": "long-mtp1-cache1024-s095"
+    },
+    {
+      "source_basename": "long-mtp1-cache1024-ub512.json",
+      "source_sha256": "769cf65d928c751fd769c319807c763fe9d71b05a984cc6b06dd67cf7c3573bf",
+      "export": "measurements.json",
+      "config_name": "long-mtp1-cache1024-ub512"
+    },
+    {
+      "source_basename": "long-mtp1-cache512-s095.json",
+      "source_sha256": "09fce7a2ffd1410d4e09e5b85341f1ab4f196f4c046fea9b0cc53aef0101a20c",
+      "export": "measurements.json",
+      "config_name": "long-mtp1-cache512-s095"
+    },
+    {
+      "source_basename": "long-mtp1-plain.json",
+      "source_sha256": "dfcd1ea69c6d2fdec91676911a64555f2a84916a5d42a06e3534dba5bc90a473",
+      "export": "measurements.json",
+      "config_name": "long-mtp1-plain"
+    },
+    {
+      "source_basename": "long-mtp3-cpu37-ub512.json",
+      "source_sha256": "a0974e986007778efee2d958cbdf17bb1e91354158fb1f1dfbe93782c7401eec",
+      "export": "measurements.json",
+      "config_name": "long-mtp3-cpu37-ub512"
+    },
+    {
+      "source_basename": "long-mtp3-ub512.json",
+      "source_sha256": "c2cc66e1464f98d1bda33bb8392fe16f564fe7e8fc838ea9b5411a7b05daa8f5",
+      "export": "measurements.json",
+      "config_name": "long-mtp3-ub512"
+    },
+    {
+      "source_basename": "mtp1-cache1024-s095.json",
+      "source_sha256": "e10d450051482c264443c15ca3c5ed32f6ce03ef3e9ba0091bacb9c569367ff5",
+      "export": "measurements.json",
+      "config_name": "mtp1-cache1024-s095"
+    },
+    {
+      "source_basename": "mtp1-cache512-s095-t12.json",
+      "source_sha256": "3847360d3f876472c77bed51c709c1a49ca621ee630443fae122eefd81a79c0b",
+      "export": "measurements.json",
+      "config_name": "mtp1-cache512-s095-t12"
+    },
+    {
+      "source_basename": "mtp1-cache512-s095.json",
+      "source_sha256": "b03154fe3c635f3b03c02b251299395fbf3608492b709f7671be909beb6c3156",
+      "export": "measurements.json",
+      "config_name": "mtp1-cache512-s095"
+    },
+    {
+      "source_basename": "mtp1-confirm.json",
+      "source_sha256": "3c1548d5d0b732e03ede86129ea6c6ebd10b9f47d025a952fc4d9aab38747985",
+      "export": "measurements.json",
+      "config_name": "mtp1-confirm"
+    },
+    {
+      "source_basename": "mtp1-cpu37-t12.json",
+      "source_sha256": "424fe278f5a19838deea589a37d8ac9fb9a72b65aaf94405463579b01753fec1",
+      "export": "measurements.json",
+      "config_name": "mtp1-cpu37-t12"
+    },
+    {
+      "source_basename": "mtp1-cpu37-ub512.json",
+      "source_sha256": "e140362f791897b4cd02476f461258413fe2928297919bd3e4b8887069594ebc",
+      "export": "measurements.json",
+      "config_name": "mtp1-cpu37-ub512"
+    },
+    {
+      "source_basename": "mtp1-cpu37.json",
+      "source_sha256": "1e6827d3ed56527a1ec2d823cd192c5bc7d86ca5596ae0864f73f58ef958e48a",
+      "export": "measurements.json",
+      "config_name": "mtp1-cpu37"
+    },
+    {
+      "source_basename": "mtp1-t12.json",
+      "source_sha256": "c70dc2ecce5a9c80e9ac489b030780d947b7afc4421382f2ba73237842e16c46",
+      "export": "measurements.json",
+      "config_name": "mtp1-t12"
+    },
+    {
+      "source_basename": "mtp1.json",
+      "source_sha256": "0255a4da3d7b535ae21872fa0f4eaee36311535551bd42de206485ec909eb389",
+      "export": "measurements.json",
+      "config_name": "mtp1"
+    },
+    {
+      "source_basename": "mtp2.json",
+      "source_sha256": "860be6fede5e5967091a8f4cd60396b39dad5bf2bea8597756fc03e4e7c80a07",
+      "export": "measurements.json",
+      "config_name": "mtp2"
+    },
+    {
+      "source_basename": "mtp3-cpu37.json",
+      "source_sha256": "5ccfcfdbb39e6a9fa8e044ee20b69a2545326f76a0afac122d4241b33068d8e4",
+      "export": "measurements.json",
+      "config_name": "mtp3-cpu37"
+    },
+    {
+      "source_basename": "mtp3-ub512.json",
+      "source_sha256": "ac818263fc86d75d485810595e1d39bf25a6ce212b54c6cadc26cd4ee83feee0",
+      "export": "measurements.json",
+      "config_name": "mtp3-ub512"
+    },
+    {
+      "source_basename": "mtp4.json",
+      "source_sha256": "0a62494be305f32cf5343c3fb0afbfdec366b68de43246d6aa11e31250e0b1f2",
+      "export": "measurements.json",
+      "config_name": "mtp4"
+    },
+    {
+      "source_basename": "perf-baseline-long.json",
+      "source_sha256": "e6b9b373dee4d37c906b57a9e3c5b21f05c42dcbd794066f2b486f19a3c14370",
+      "export": "measurements.json",
+      "config_name": "perf-baseline-long"
+    },
+    {
+      "source_basename": "perf-baseline.json",
+      "source_sha256": "212d680d023f5fa5fda9cc6e24338c1c477eb1018d77c3a781f2ce06af579e23",
+      "export": "measurements.json",
+      "config_name": "perf-baseline"
+    },
+    {
+      "source_basename": "perf-cache1024-ub512-long.json",
+      "source_sha256": "7172338742d043b5ee51ba1db7b0c678304594bda4f89d9116eabe97e6e2027a",
+      "export": "measurements.json",
+      "config_name": "perf-cache1024-ub512-long"
+    },
+    {
+      "source_basename": "perf-cache1024-ub512.json",
+      "source_sha256": "bd1b91b76d1b8e312d8164d8bddc81031026098a899bac7b66c7619312511767",
+      "export": "measurements.json",
+      "config_name": "perf-cache1024-ub512"
+    },
+    {
+      "source_basename": "perf-cache512-ub512-long.json",
+      "source_sha256": "3916f4740e67a98664ae4be4f290bf231a7dca33bf0fa6be82971ac757b2f23d",
+      "export": "measurements.json",
+      "config_name": "perf-cache512-ub512-long"
+    },
+    {
+      "source_basename": "perf-cache512-ub512.json",
+      "source_sha256": "55d9f1f5c3b7640c7dacdfba7a9c0602020703e56edf6923de9558a3ed055bf7",
+      "export": "measurements.json",
+      "config_name": "perf-cache512-ub512"
+    },
+    {
+      "source_basename": "perf-cpu37-ub512-long.json",
+      "source_sha256": "b643ceca0d608690922efe32f10c50033787ea64a57daa49ab78b574b9a3308f",
+      "export": "measurements.json",
+      "config_name": "perf-cpu37-ub512-long"
+    },
+    {
+      "source_basename": "perf-cpu37-ub512.json",
+      "source_sha256": "0ec296f0beb2a014e9c4d1c9ab52cdef34b484d7f87c6dd191a5fdf576868a8a",
+      "export": "measurements.json",
+      "config_name": "perf-cpu37-ub512"
+    },
+    {
+      "source_basename": "stress-finalist.json",
+      "source_sha256": "52379426596fad8715118701acc48eef9c59f55a0558beb0d177859640284601",
+      "export": "measurements.json",
+      "config_name": "stress-finalist"
+    }
+  ]
+}
